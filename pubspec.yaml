@@ -1,0 +1,142 @@
+name: grc
+description: A new Flutter project.
+
+publish_to: "none"
+
+version: 1.1.11+30
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  auth_buttons:
+    git:
+      url: https://github.com/elbeicktalat/flutter_auth_buttons
+      ref: cd366eecf31639198286de48af4efa9280f06c77
+
+  cloud_firestore: 4.9.3
+  firebase_auth: 4.10.1
+  firebase_core: 2.17.0
+  firebase_database: 10.2.7
+  firebase_dynamic_links: 5.3.7
+  firebase_messaging: 14.6.9
+  firebase_storage: 11.2.8
+  firebase_ui_firestore: ^1.5.12
+
+  cached_network_image: ^3.2.3
+  cupertino_icons: ^1.0.2
+  device_info_plus: ^9.0.3
+  fireflutter:
+    path: ../..
+
+  font_awesome_flutter: ^10.5.0
+  flutter_native_splash: ^2.3.2
+  flutter_localizations:
+    sdk: flutter
+  go_router: ^10.1.0
+  google_fonts: ^5.1.0
+  google_sign_in: ^6.1.5
+  intl: any
+  provider: ^6.0.5
+
+  rxdart: ^0.27.7
+  youtube_player_flutter: ^8.1.2
+  sign_in_with_apple: ^5.0.0
+  shorebird_code_push: ^1.1.0
+  supabase_flutter: ^1.10.16
+  # share_plus: ^4.5.3
+  share_plus: ^7.2.2
+
+  # wechat_assets_picker: ^8.7.1
+
+  auto_size_text: ^3.0.0
+  shared_preferences: ^2.2.1
+  flutter_staggered_grid_view: ^0.7.0
+  # simple_chips_input: ^1.1.0
+
+  # infinite_scroll_pagination: ^4.0.0
+
+  country_code_picker: ^3.0.0
+  package_info_plus: ^4.2.0
+  sliding_sheet2: ^2.0.1
+  devicelocale: ^0.7.0
+  light_compressor: ^2.2.0
+  file_picker: ^5.5.0
+  video_player: ^2.8.1
+  video_trimmer: ^3.0.1
+  flutter_cache_manager: ^3.3.1
+  smooth_page_indicator: ^1.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  integration_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: "^0.13.1"
+  patrol: ^2.3.0
+  patrol_finders: ^1.0.0
+
+dependency_overrides:
+  font_awesome_flutter:
+    path: lib/font_awesome
+  flutter_inappwebview:
+    git:
+      url: https://github.com/nesquikm/flutter_inappwebview
+      ref: heads/v5.7.2+3_fix_xcode_17
+
+  firebase_auth: 4.10.1
+  firebase_storage: 11.2.8
+  firebase_messaging: 14.6.9
+  firebase_dynamic_links: 5.3.7
+  firebase_database: 10.2.7
+  firebase_core: 2.17.0
+  cloud_firestore: 4.9.3
+
+flutter:
+  assets:
+    - shorebird.yaml
+    - assets/images/entry_background.webp
+    - assets/images/logo.png
+    - assets/images/no_result.png
+    - assets/images/coach.png
+    - assets/images/player.png
+
+  uses-material-design: true
+
+# command: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#ffffff"
+  image: tmp/grc_splash_icon.png
+  # branding: assets/branding-production.png
+  # color_dark: "#121212"
+  # image_dark: assets/logo-production.png
+  # branding_dark: assets/branding-production.png
+
+  android_12:
+    image: tmp/grc_splash_icon.png
+    icon_background_color: "#ffffff"
+    # image_dark: assets/logo-production.png
+    # icon_background_color_dark: "#121212"
+
+  web: false
+
+# command: flutter pub run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "tmp/grc_app_icon.jpg"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
+patrol:
+  app_name: grc
+  android:
+    package_name: com.grc.ath
+  ios:
+    bundle_id: com.grc.grc

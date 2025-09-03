@@ -1,0 +1,79 @@
+{
+  "project_info": {
+    "project_number": "792437407491",
+    "firebase_url": "https://grc-30ca7-default-rtdb.firebaseio.com",
+    "project_id": "grc-30ca7",
+    "storage_bucket": "grc-30ca7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792437407491:android:3099111783bdc1a0f9f336",
+        "android_client_info": {
+          "package_name": "com.grc.ath"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "792437407491-b89qfouo6bbsbgb5u23qibqjo6ab29in.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grc.ath",
+            "certificate_hash": "9c7e496abdadc006dac1c02e205d2015505c1bc0"
+          }
+        },
+        {
+          "client_id": "792437407491-qftomtjqagjpr3uamjqa17vu910bn6o7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grc.ath",
+            "certificate_hash": "ce75562d37508b0a3b8cc9e8cf91462f3c2987a2"
+          }
+        },
+        {
+          "client_id": "792437407491-tbfqjgq4ospf2lva7pl6r8g9nb8qhlda.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grc.ath",
+            "certificate_hash": "90c69664753cd4b886ff073a6842cc2ad60428b7"
+          }
+        },
+        {
+          "client_id": "792437407491-uul911nqpids2p2gk1s199ihbjjfr9u3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.grc.ath",
+            "certificate_hash": "ce7ffa1d7c2a62fec9485c2795869bdd1fb5dda7"
+          }
+        },
+        {
+          "client_id": "792437407491-vts7u182p81huk2p9r61d2toikh8btiu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYkcVbjQAmTGmQEHza8_YsEurz99_e9Hk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "792437407491-1787eercv4gcpilpkencihr8n1n20oe9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "792437407491-39bf63c022ppn96mdj0rtl7np1k9muc8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fireflutterAdmin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,18 @@
+enum ProfileError {
+  none,
+  documentNotExists,
+  gender,
+  name,
+  firstName,
+  lastName,
+  middleName,
+  photo,
+  type,
+  playerDetails,
+  coachDetails,
+  unknownType,
+  schoolName,
+  schoolAddress,
+  height,
+  weight,
+}
